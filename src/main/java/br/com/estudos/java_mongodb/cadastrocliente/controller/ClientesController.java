@@ -30,11 +30,11 @@ public class ClientesController {
     public Clientes buscarPorId(@PathVariable String id) {
         return service.buscarPorId(id);
     }
-/*
+
     @PutMapping("/{id}")
-    public Cliente atualizar(@PathVariable String id, @RequestBody Cliente cliente) {
+    public Clientes atualizar(@PathVariable String id, @RequestBody Clientes cliente) {
         return service.atualizar(id, cliente);
-    }*/
+    }
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
